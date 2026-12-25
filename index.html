@@ -10758,7 +10758,8 @@ function Os({prompt:e,onInspect:t,isBookmarked:n,onToggleBookmark:r}){let[i,a]=(
 html,body{background:var(--jp-bg);color:var(--jp-ink)}
 body{font-family:var(--jp-sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 [class~="bg-[#140a05]"].min-h-screen{background:var(--jp-bg);color:var(--jp-ink);font-family:var(--jp-sans)}
-[class~="bg-[#140a05]"]:not(.min-h-screen){background:var(--color-zinc-950)}
+body[class~="bg-[#140a05]"]{background:var(--jp-bg)}
+[class~="bg-[#140a05]"]:not(.min-h-screen):not(body){background:var(--color-zinc-950)}
 .fixed.pointer-events-none.-z-10{display:none}
 :focus-visible{outline:2px solid var(--jp-or);outline-offset:3px}
 ::selection{background:var(--jp-or);color:#141414}
